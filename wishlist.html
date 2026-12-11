@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wishlist – JOOUST</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <span class="brand-icon">🛒</span>
+                <div>
+                    <h1>JOOUST <span>Marketplace</span></h1>
+                    <p class="tagline">Buy & sell on campus</p>
+                </div>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html">Home</a>
+                <a href="marketplace.html">Marketplace</a>
+                <a href="sell.html">Sell</a>
+                <a href="wishlist.html" class="active">Wishlist <span id="wishlist-count" class="badge">0</span></a>
+                <a href="my-listings.html">My Listings</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <div class="page-head">
+            <h2>My Wishlist</h2>
+            <p>Items you've saved for later. These persist in your browser.</p>
+        </div>
+        <div id="wishlist-container" class="items-grid"></div>
+        <div id="empty-wishlist" class="empty-state">
+            <div class="empty-icon">💔</div>
+            <h3>Your wishlist is empty</h3>
+            <p>Browse the marketplace and tap the heart icon to save items.</p>
+            <a href="marketplace.html" class="btn primary">Browse marketplace</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 JOOUST Student Marketplace. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="toast" class="toast"></div>
+    <script src="js/app.js"></script>
+    <script src="js/wishlist.js"></script>
+</body>
+</html>
