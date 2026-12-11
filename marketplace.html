@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace – JOOUST</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <span class="brand-icon">🛒</span>
+                <div>
+                    <h1>JOOUST <span>Marketplace</span></h1>
+                    <p class="tagline">Buy & sell on campus</p>
+                </div>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html">Home</a>
+                <a href="marketplace.html" class="active">Marketplace</a>
+                <a href="sell.html">Sell</a>
+                <a href="wishlist.html">Wishlist <span id="wishlist-count" class="badge">0</span></a>
+                <a href="my-listings.html">My Listings</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <div class="page-head">
+            <h2>Browse Marketplace</h2>
+            <p>Find great deals from fellow JOOUST students.</p>
+        </div>
+
+        <div class="filters">
+            <div class="filter-group grow">
+                <label for="search-input">Search</label>
+                <input type="text" id="search-input" placeholder="Search 300+ items...">
+            </div>
+            <div class="filter-group">
+                <label for="category-filter">Category</label>
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="Books">Books</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Furniture">Furniture</option>
+                    <option value="Clothing">Clothing</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="price-filter">Price</label>
+                <select id="price-filter">
+                    <option value="all">Any price</option>
+                    <option value="0-1000">Under KSh 1,000</option>
+                    <option value="1000-3000">KSh 1,000 – 3,000</option>
+                    <option value="3000-5000">KSh 3,000 – 5,000</option>
+                    <option value="5000+">Above KSh 5,000</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="sort-filter">Sort by</label>
+                <select id="sort-filter">
+                    <option value="default">Newest</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="name-asc">Name: A–Z</option>
+                </select>
+            </div>
+            <button id="clear-filters" class="btn ghost small">Clear</button>
+        </div>
+
+        <p id="result-count" class="result-count">Loading inventory...</p>
+        
+        <div id="items-container" class="items-grid"></div>
+        
+        <div style="text-align: center; margin-top: 2rem;">
+            <button id="load-more-btn" class="btn primary" style="display: none;">Load More Items</button>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 JOOUST Student Marketplace. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="toast" class="toast"></div>
+    <script src="js/app.js"></script>
+    <script src="js/marketplace.js"></script>
+</body>
+</html>
