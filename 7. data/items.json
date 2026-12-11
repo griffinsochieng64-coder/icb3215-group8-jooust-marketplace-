@@ -1,0 +1,5 @@
+[
+    { "id": 1, "name": "Engineering Mathematics Textbook", "category": "Books", "price": 1500, "condition": "Used", "description": "Kreyszig 10th edition. Minimal highlighting.", "sellerName": "John Doe", "seller": "john@jooust.ac.ke", "phone": "0712345678", "datePosted": "2026-11-10", "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=600&auto=format&fit=crop" },
+    { "id": 2, "name": "HP 65W Laptop Charger", "category": "Electronics", "price": 2000, "condition": "Like New", "description": "Original HP USB-C charger. Barely used.", "sellerName": "Jane Smith", "seller": "jane@jooust.ac.ke", "phone": "0723456789", "datePosted": "2026-11-11", "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?q=80&w=600&auto=format&fit=crop" },
+    { "id": 3, "name": "Wooden Study Desk", "category": "Furniture", "price": 3500, "condition": "Used", "description": "Sturdy desk. Minor scratches.", "sellerName": "Mike Johnson", "seller": "mike@jooust.ac.ke", "phone": "0734567890", "datePosted": "2026-11-09", "image": "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?q=80&w=600&auto=format&fit=crop" }
+]
